@@ -1,0 +1,5 @@
+{
+  "name": "Focus Reader",
+  "description": "A TikTok-style EPUB reader for people with ADHD. Swipe through books paragraph by paragraph and level up as you read.",
+  "requestFramePermissions": []
+}
